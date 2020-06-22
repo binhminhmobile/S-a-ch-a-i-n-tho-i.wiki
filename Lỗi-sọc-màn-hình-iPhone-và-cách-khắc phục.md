@@ -33,9 +33,9 @@ Bên cạnh đó, nếu còn băn khoăn về việc thay màn hình iphone bị
 
 * [Lỗi sọc màn hình iPhone và cách khắc phục - Medium](https://medium.com/@binhminhmobile/l%E1%BB%97i-s%E1%BB%8Dc-m%C3%A0n-h%C3%ACnh-iphone-v%C3%A0-c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c-763bb610d4be)
 * [Lỗi sọc màn hình iPhone và cách khắc phục - Reddit](https://www.reddit.com/user/binhminhmobile/comments/hdppvh/l%E1%BB%97i_s%E1%BB%8Dc_m%C3%A0n_h%C3%ACnh_iphone_v%C3%A0_c%C3%A1ch_kh%E1%BA%AFc_ph%E1%BB%A5c/)
-* Lỗi sọc màn hình iPhone và cách khắc phục - Behance
-* Lỗi sọc màn hình iPhone và cách khắc phục - Tumblr
-* Lỗi sọc màn hình iPhone và cách khắc phục - Github
-* Lỗi sọc màn hình iPhone và cách khắc phục - Gitlab
+* [Lỗi sọc màn hình iPhone và cách khắc phục - Behance](https://www.behance.net/gallery/99321867/Li-sc-man-hinh-iPhone-va-cach-khc-phc)
+* [Lỗi sọc màn hình iPhone và cách khắc phục - Tumblr](https://binhminhmobile.tumblr.com/post/621618820872830976/l%E1%BB%97i-s%E1%BB%8Dc-m%C3%A0n-h%C3%ACnh-iphone-v%C3%A0-c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c)
+* [Lỗi sọc màn hình iPhone và cách khắc phục - Gitlab](https://gitlab.com/binhminhmobile/sua-dien-thoai/-/wikis/L%E1%BB%97i-s%E1%BB%8Dc-m%C3%A0n-h%C3%ACnh-iPhone-v%C3%A0-c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c)
+* [Lỗi sọc màn hình iPhone và cách khắc phục - Document](https://docs.google.com/document/d/1mpiM6WaMFyom5XmLo9WRYHXUHf88Jok4110vWAdz0bo/)
 * [Lỗi sọc màn hình iPhone và cách khắc phục - Blogspot](https://binhminhmobile167.blogspot.com/2020/06/loi-soc-man-hinh-iphone-va-cach-khacphuc.html)
-* Lỗi sọc màn hình iPhone và cách khắc phục - WordPress
+* [Lỗi sọc màn hình iPhone và cách khắc phục - WordPress](https://binhminhmobile167.wordpress.com/2020/06/22/loi-soc-man-hinh-iphone-va-cach-khac-phuc/)
